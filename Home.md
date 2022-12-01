@@ -1,0 +1,3 @@
+Welcome to the machine-learning-evaluation-utils wiki!
+
+The functions have doc-strings, so with a little effort you'll succeed on using them...
